@@ -1,1 +1,0 @@
-Update : rewrote the code for the ball . . .  I think it'll work, but I just don't know how to get it to display . . . . so , yeah. 
